@@ -134,3 +134,9 @@ GSAP runs in the browser. Do not call gsap or ScrollTrigger during SSR.
 ### Learn More
 
 https://gsap.com/resources/React
+
+## House adaptation — how lugas works
+
+- **StrictMode check:** in dev, React StrictMode double-invokes effects — verify the preview does not show doubled or stacked animations, and that navigating away and back leaves no leaked ScrollTriggers (cleanup is proven in the running app, not by reading the hook).
+- Prefer `useGSAP()` as the skill directs; register plugins once, outside components.
+- Watch the animation play once in the rendered app before delivery; deliver by path and report briefly in casual Indonesian.
